@@ -42,6 +42,7 @@ Every repo is checked out beside this one under `/Volumes/T9/git/`. The canonica
 | `hyperpanels/search` | Next.js comic-panel search FE + admin | hyperpanels.starwars.guide |
 | `hyperpanels/data` | Python ingestion pipeline (panels → OpenAI Vision → Typesense) | — |
 | `hyperpanels/keyboard` | iOS app + custom keyboard over the same Typesense catalog | App Store (in progress) |
+| `hyperpanels/app` | Electron Mac menu bar app: search panels, copy image or link | unsigned dmg (not shipped yet) |
 | `clone-defense` | Canvas 2D tower-defense game (Jedi Defense); ships as a subdirectory of the hub | starwars.guide/clone-defense/ (live) |
 
 ## Commands
