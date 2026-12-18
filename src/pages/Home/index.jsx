@@ -256,9 +256,11 @@ const Home = () => {
         }
       }
       if (!scrollToChar) {
+        // Luke is only the default scroll target, not a navigation: the URL
+        // stays at `/`. Pushing /character/Luke Skywalker here made GA4's
+        // history-change tracking log every home visit as a second page_view
+        // on Luke's page (and helmet swapped in his title for it).
         scrollToChar = characters.find(c => c.title === 'Luke Skywalker') || characters[0];
-        const defaultYearObj = years.find(y => y.year === 0) || years[0];
-        history.push(`/character/${encodeURIComponent(scrollToChar.title)}?year=${defaultYearObj.year}`);
       }
 
       let scrollToYear = null;
